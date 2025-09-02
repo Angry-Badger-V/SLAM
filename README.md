@@ -13,10 +13,10 @@ The robot navigates along user-defined waypoints while estimating its position a
   - Motion noise
   - Sensor noise
 - Visualization:
-  - Blue robot → ground-truth position
-  - Red robot → estimated position
-  - Black dots → true landmarks
-  - Red crosses → estimated landmarks
+  - Blue robot - ground-truth position
+  - Red robot - estimated position
+  - Black dots - true landmarks
+  - Red crosses - estimated landmarks
   - Paths drawn for both true and estimated trajectories
 
 ---
@@ -38,15 +38,15 @@ python slam.py
 ```
 
 ### Controls
-- Mouse click: Add waypoints (green dots/lines)
-- Enter: Start simulation
-- Space: Pause/resume
-- Esc: Quit
+- Mouse click: Add waypoints (green dots/lines).
+- Enter: Start simulation.
+- Space: Pause/resume.
+- Esc: Quit.
 
 ## How it works
-1. Simulator generates noisy robot motion and landmark observations
-2. RobotSlam updates its belief on the robot's trajectory and landmark positions
-3. True positions and estimates are drawn together for comparison
+1. Simulator generates noisy robot motion and landmark observations.
+2. RobotSlam updates its belief on the robot's trajectory and landmark positions.
+3. True positions and estimates are drawn together for comparison.
 
 ## Demo
 1. Draw a path by clicking points on the screen.
